@@ -1,31 +1,3 @@
-- id: item-nd-nareti-u-k-gupta-d-adak
-  section: submitted
-  status: submitted
-  year: null
-  authors_display: Nareti, U.K., Gupta, D., Adak, C., Chattopadhyay, S., Riese, E., Chakraborty, T., Agarwal, M., Kumar, S.
-  authors:
-  - Nareti, U.K.
-  - Gupta, D.
-  - Adak, C.
-  - Chattopadhyay, S.
-  - Riese, E.
-  - Chakraborty, T.
-  - Agarwal, M.
-  - Kumar, S.
-  title: Assessing Engineering Student Perceptions of Introductory CS Courses in an Indian Context
-  venue: null
-  award: null
-  research_areas:
-  - statistical-machine-learning
-  citation: Nareti, U.K., Gupta, D., Adak, C., Chattopadhyay, S., Riese, E., Chakraborty, T., Agarwal, M., Kumar, S. Assessing Engineering Student Perceptions of Introductory CS Courses in an Indian Context.
-  links:
-  - label: Preprint
-    type: preprint
-    url: https://arxiv.org/abs/2508.06563
-  tags:
-  - Computing education
-  - Student perceptions
-  - Education analytics
 - id: item-nd-payra-p-jagadish-sen-t-chakraborty
   section: submitted
   status: submitted
@@ -308,6 +280,34 @@
   - Stablecoins
   - Political risk
   - Complex networks
+- id: item-nd-nareti-u-k-gupta-d-adak
+  section: journal
+  status: published
+  year: 2026
+  authors_display: Nareti, U.K., Gupta, D., Adak, C., Chattopadhyay, S., Riese, E., Chakraborty, T., Agarwal, M., Kumar, S.
+  authors:
+  - Nareti, U.K.
+  - Gupta, D.
+  - Adak, C.
+  - Chattopadhyay, S.
+  - Riese, E.
+  - Chakraborty, T.
+  - Agarwal, M.
+  - Kumar, S.
+  title: Assessing Engineering Student Perceptions of Introductory CS Courses in an Indian Context
+  venue: ACM Transactions on Computing Education
+  award: null
+  research_areas:
+  - statistical-machine-learning
+  citation: Nareti, U.K., Gupta, D., Adak, C., Chattopadhyay, S., Riese, E., Chakraborty, T., Agarwal, M., Kumar, S. Assessing Engineering Student Perceptions of Introductory CS Courses in an Indian Context.
+  links:
+  - label: Paper
+    type: paper
+    url: https://arxiv.org/abs/2508.06563
+  tags:
+  - Computing education
+  - Student perceptions
+  - Education analytics
 - id: item-nd-besher-d-pathak-r-panja-m
   section: journal
   status: published

@@ -56,15 +56,6 @@
     topic: ML for Risk Assessment
     url: https://www.linkedin.com/in/bimoldanmagzhanriskexpert/
     image: /assets/images/foreml/people/magzhan.png
-  - name: Rahul Goswami
-    designation: PhD
-    affiliation: IIT Guwahati
-    detail: jointly with Dr. Palash Ghosh
-    period: 2021 – present
-    role: PhD, IIT Guwahati, jointly with Dr. Palash Ghosh. 2021 – present.
-    topic: ML for Data Irregularities
-    url: https://www.iitg.ac.in/stud/rahul.goswami/
-    image: /assets/images/foreml/people/rahul.png
   - name: Ali Rammal
     designation: PhD
     affiliation: Sorbonne Université
@@ -119,6 +110,16 @@
     image: /assets/images/foreml/people/sentia.png
 - group: Alumni (PhD/Postdoc)
   people:
+  - name: Rahul Goswami
+    role: IIT Guwahati, jointly with Dr. Palash Ghosh. 2021 – 2027. Now Senior Researcher.
+    topic: ML for Data Irregularities
+    url: https://statml.in/
+    image: /assets/images/foreml/people/rahul.png
+    affiliation: IIT Guwahati
+    position: PhD
+    supervision: Jointly with Dr. Palash Ghosh.
+    period: 2021 – 2027
+    current_status: Senior Researcher
   - name: Shovon Sengupta
     role: BITS Pilani, Hyderabad, jointly with Dr. Sunny K Singh. May 2021 – February 2026. Now Director at Fidelity Investments.
     topic: Macroeconomic Forecasting and Machine Learning

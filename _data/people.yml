@@ -74,14 +74,6 @@
     topic: ML for Volatility Forecasting
     url: https://www.linkedin.com/in/kirtivardhan-singh/
     image: /assets/images/foreml/people/kirtivardhan.png
-  - name: Nilasha Majumdar
-    designation: Research Assistant
-    affiliation: SAFIR, Sorbonne Université Abu Dhabi. 
-    role: Research Assistant, Sorbonne Université Abu Dhabi
-    period: Aug 2026 - present
-    topic: Spatiotemporal Deep Learning
-    url: https://www.linkedin.com/in/nilasha-majumdar/
-    image: /assets/images/foreml/people/nilasha.png
   - name: Yueyan Zhang
     designation: PhD
     affiliation: Sorbonne Université
@@ -91,15 +83,6 @@
     topic: Neuro-Symbolic AI
     url: https://www.linkedin.com/in/yueyan-zhang-442820386/
     image: /assets/images/foreml/people/Yueyan.png
-  - name: Muhsina V S
-    designation: Research Assistant
-    affiliation: SAFIR, Sorbonne Université Abu Dhabi. 
-    detail: Jointly with Dr. Grace Younes
-    period: Oct 2026 – present
-    role: Research Assistant, Sorbonne Université Abu Dhabi
-    topic: Probabilistic Forecasting
-    url: https://www.linkedin.com/in/muhsina-datascientist/
-    image: /assets/images/foreml/people/muhsina.png
   - name: Sentia Al Maqatish
     designation: MS Thesis
     affiliation: CIDSAI, NYU Abu Dhabi. 
@@ -160,6 +143,14 @@
     current_status: Assistant Prof. at the University of Birmingham, Dubai
 - group: Former BS/MS thesis students
   people:
+  - name: Nilasha Majumdar
+    role: Research Assistant, Sorbonne Université, funded by SAFIR. August – December 2026.
+    topic: Spatiotemporal Deep Learning
+    url: https://www.linkedin.com/in/nilasha-majumdar/
+    image: /assets/images/foreml/people/nilasha.png
+    affiliation: SAFIR, Sorbonne Université Abu Dhabi. 
+    detail: Funded by SAFIR
+    period: August – December 2026
   - name: Donia Besher
     role: BS Mathematics, Sorbonne Université, funded by SAFIR. August 2024 – July 2026. Now MS-PhD at KAUST.
     topic: Probabilistic time-series forecasting

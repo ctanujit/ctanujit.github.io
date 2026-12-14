@@ -85,7 +85,7 @@ sections:
     title: Bachelor of Science (B.Sc.)
     organization: Bidhannagar College, Kolkata, India
     details:
-    - '**Subjects:** Statistics (Honours), Mathematics, Physics.'
+    - '**Subjects:** Statistics (Major), Mathematics, Physics.'
 - id: teaching
   title: Teaching
   entries:
@@ -127,6 +127,10 @@ sections:
 - id: consultancy
   title: Consultancy
   entries:
+  - period: Jan 2027–Ongoing
+    title: Consultant/SME for NDCS-SUAD Research Project
+    organization: 'National Dental Centre Singapore (Title: Long-Term Survival and Treatment Outcomes of Cracked Teeth)'
+    details: []
   - period: Oct 2025–Dec 2026
     title: External Consultant/SME for IGC-ISGH Research Project
     organization: 'BITS Pilani, Hyderabad Campus (Title: Integrating Climate Shocks into Inflation Modeling and Forecasting)'

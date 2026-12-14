@@ -74,8 +74,14 @@
   - health-ai
   - statistical-machine-learning
   citation: Xu, J., Qian, T., Chakraborty, T., Dahmani, S.A., Chakraborty, B. Marginal Causal Excursion Effects Estimation in Mobile Health Interventions with Ordinal Outcomes under Micro-Randomized Trials.
-  links: []
-  links_note: Bracket labels are printed on the source page, but no URL was present in the HTML.
+  links:
+  links:
+  - label: Preprint
+    type: preprint
+    url: https://arxiv.org/abs/2612.08071
+  - label: Code
+    type: code
+    url: https://github.com/Kenny-Jing-Xu/EMEE-ML
   tags:
   - Mobile health
   - Causal inference

@@ -14,11 +14,11 @@ profile:
   show_cv_download: false
 bio:
   permission: The following bio and [**this photo**]({MEDIA_PHOTO}) may be used in media releases without further permission.
-  text: Dr. Tanujit Chakraborty is an **Associate Professor of Statistics and Data Science** at Sorbonne University Abu Dhabi,
+  text: Dr. Tanujit Chakraborty is an Associate Professor of Statistics and Data Science at Sorbonne University Abu Dhabi,
     UAE and the Sorbonne Center for Artificial Intelligence (SCAI), Sorbonne University Paris, France.
-    He is also an **Adjunct Associate Professor** at Duke-NUS Medical School, National
+    He is also an Adjunct Associate Professor at Duke-NUS Medical School, National
     University of Singapore, and an affiliated faculty member at CIDSAI, NYU Abu Dhabi. He earned
-    his **Habilitation (HDR) in Mathematics** from Sorbonne Université, Paris, and a **PhD in Statistical AI** from the Indian
+    his Habilitation (HDR) in Mathematics from Sorbonne Université, Paris, and a PhD in Statistical AI from the Indian
     Statistical Institute (ISI), Kolkata, where he studied statistical machine learning and spatial time series. His work
     integrates statistical learning, graph theory, and deep learning, with an emphasis on developing models that can reason
     about structured and temporal data. He has maintained an active consulting practice, assisting PharmaACE, ITC Limited,
@@ -94,11 +94,11 @@ sections:
     organization: ''
     details: []
   - period: July–Oct 2021
-    title: Teaching "Data Analytics" (MBA)
+    title: Taught "Data Analytics" (MBA)
     organization: Indian Institute of Foreign Trade (IIFT), India
     details: []
   - period: June–Nov 2021
-    title: Teaching "Causal Inference in Statistics"
+    title: Taught "Causal Inference in Statistics"
     organization: XIM University, Bhubaneswar, India
     details: []
 - id: visiting-positions
@@ -127,6 +127,10 @@ sections:
 - id: consultancy
   title: Consultancy
   entries:
+  - period: Oct 2025–Dec 2026
+    title: External Consultant/SME for IGC-ISGH Research Project
+    organization: BITS Pilani, Hyderabad Campus (Title: Integrating Climate Shocks into Inflation Modeling and Forecasting)
+    details: []
   - period: Dec 2022–Mar 2023
     title: Statistical Consultant for Pharma Forecasting Tool Development
     organization: PharmaACE Analytics Pvt. Ltd.

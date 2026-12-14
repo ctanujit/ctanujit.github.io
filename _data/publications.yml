@@ -1,30 +1,31 @@
-- id: item-nd-payra-p-jagadish-sen-t-chakraborty
+- id: item-nd-pathak-r-tamalika-koley-t-chakraborty
   section: submitted
   status: submitted
   year: null
-  authors_display: Payra, P., Jagadish, Sen, T., Chakraborty, T.
+  authors_display: Pathak, R., Koley, T., Basak, S., Bandyopadhyay, D., Chakraborty, T.
   authors:
-  - Payra, P.
-  - Jagadish
-  - Sen, T.
+  - Pathak, R.
+  - Koley, T.
+  - Basak, S.
+  - Bandyopadhyay, D.
   - Chakraborty, T.
-  title: 'SIGMA: Symmetry-aware, Intelligent, Geometric, Multi-faced Adaptive Traffic Control for Reliable Intelligent Transportation Systems'
+  title: 'EnSurv: Deep Generative Survival Modeling with Application to Kidney Graft Outcomes'
   venue: null
   award: null
   research_areas:
   - statistical-machine-learning
-  citation: 'Payra, P., Jagadish, Sen, T., Chakraborty, T. SIGMA: Symmetry-aware, Intelligent, Geometric, Multi-faced Adaptive Traffic Control for Reliable Intelligent Transportation Systems.'
+  citation: 'Pathak, R., Koley, T., Basak, S., Bandyopadhyay, D., Chakraborty, T. EnSurv: Deep Generative Survival Modeling with Application to Kidney Graft Outcomes.'
   links:
   - label: Preprint
     type: preprint
-    url: https://arxiv.org/abs/2608.18263
+    url: https://arxiv.org/abs/2611.32127
   - label: Code
     type: code
-    url: https://github.com/pratham-payra/sigma_julia
+    url: https://github.com/PyCoder913/EnSurv
   tags:
-  - Traffic control
-  - Intelligent transportation
-  - Geometric learning
+  - Survival Analysis
+  - Healthcare Application
+  - Generative Deep learning
 - id: item-nd-pathak-r-roy-a-chakraborty-t
   section: submitted
   status: submitted

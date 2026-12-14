@@ -129,11 +129,11 @@ sections:
   entries:
   - period: Jan 2027–Ongoing
     title: Consultant/SME for NDCS-SUAD Research Project
-    organization: 'National Dental Centre Singapore (Title: Long-Term Survival and Treatment Outcomes of Cracked Teeth)'
+    organization: 'National Dental Centre Singapore (Project Title: Long-Term Survival and Treatment Outcomes of Cracked Teeth)'
     details: []
   - period: Oct 2025–Dec 2026
     title: External Consultant/SME for IGC-ISGH Research Project
-    organization: 'BITS Pilani, Hyderabad Campus (Title: Integrating Climate Shocks into Inflation Modeling and Forecasting)'
+    organization: 'BITS Pilani, Hyderabad Campus (Project Title: Integrating Climate Shocks into Inflation Modeling and Forecasting)'
     details: []
   - period: Dec 2022–Mar 2023
     title: Statistical Consultant for Pharma Forecasting Tool Development
@@ -146,6 +146,10 @@ sections:
 - id: awards
   title: Awards
   entries:
+  - period: December 2026
+    title: '**Research Excellence Award/ Outstanding Researcher Award** from Sorbonne University Abu Dhabi.'    
+    organization: ''
+    details: []
   - period: July 2026
     title: 'My first PhD student, *Shovon Sengupta*, received the **Best Outstanding Thesis Award** from BITS Pilani.'    
     organization: ''

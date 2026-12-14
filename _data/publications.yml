@@ -86,6 +86,33 @@
   - Mobile health
   - Causal inference
   - Ordinal outcomes
+- id: item-nd-payra-p-jagadish-sen-t-chakraborty
+  section: submitted
+  status: submitted
+  year: null
+  authors_display: Payra, P., Jagadish, Sen, T., Chakraborty, T.
+  authors:
+  - Payra, P.
+  - Jagadish
+  - Sen, T.
+  - Chakraborty, T.
+  title: 'SIGMA: Symmetry-aware, Intelligent, Geometric, Multi-faced Adaptive Traffic Control for Reliable Intelligent Transportation Systems'
+  venue: null
+  award: null
+  research_areas:
+  - statistical-machine-learning
+  citation: 'Payra, P., Jagadish, Sen, T., Chakraborty, T. SIGMA: Symmetry-aware, Intelligent, Geometric, Multi-faced Adaptive Traffic Control for Reliable Intelligent Transportation Systems.'
+  links:
+  - label: Preprint
+    type: preprint
+    url: https://arxiv.org/abs/2608.18263
+  - label: Code
+    type: code
+    url: https://github.com/pratham-payra/sigma_julia
+  tags:
+  - Traffic control
+  - Intelligent transportation
+  - Geometric learning
 - id: item-nd-besher-d-sengupta-a-chakraborty-t
   section: submitted
   status: submitted

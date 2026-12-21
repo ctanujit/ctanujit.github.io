@@ -55,7 +55,7 @@ sections:
         courses:
           - title: MATH 224 - Introduction to Optimization
             meta: "Fall 2026"
-            url: "https://github.com/ctanujit/OptML"
+            url: "https://www.ctanujit.org/OptML"
             tone: green
           - title: MATH 260 - Multivariate Data Analysis
             meta: "Spring 2022, 2023, 2024, 2025"

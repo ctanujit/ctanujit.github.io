@@ -84,6 +84,10 @@ sections:
             tone: green
 
 tutorials:
+  - date: "December 2026"
+    title: Uncertainty Quantification via Conformal Prediction
+    detail: "1 Day · Tutorial Session at ICVGIP Conference"
+    url: "https://github.com/soumyajoykundu/ICVGIP2026-CP-Tutorial-Page"
   - date: "May 2026"
     title: Spatiotemporal Deep Learning
     detail: "1 Day · FDP Program at NIT Karnataka, India"

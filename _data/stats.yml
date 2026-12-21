@@ -2,10 +2,10 @@
 # Publication counts are computed from publications.yml and are not stored here.
 scholar:
   profile_url: https://scholar.google.com/citations?user=sJOm-voAAAAJ&hl=en
-  last_updated: 2026-10-11
-  as_of: October 2026
-  citations_all: "2,189"
-  citations_since_2021: "2,011"
+  last_updated: 2026-11-30
+  as_of: November 2026
+  citations_all: "2,289"
+  citations_since_2021: "2,111"
   h_index_all: 21
   h_index_since_2021: 19
   i10_index_all: 37
